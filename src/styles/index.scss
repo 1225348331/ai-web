@@ -1,0 +1,23 @@
+@import './transition.css';
+@import url('./scrollbar.scss');
+@import url('./fonts.scss');
+
+
+
+
+* {
+	font-family: 'ali-85';
+}
+
+body {
+	width: 100vw;
+	height: 100vh;
+}
+
+#app {
+	width: 100vw;
+	height: 100vh;
+	display: flex;
+	align-items: center;
+	background: #151515;
+}
