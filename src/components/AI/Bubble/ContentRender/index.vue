@@ -15,6 +15,7 @@ import HeatmapRender from "./HeatmapRender.vue";
 import ThinkMDRender from "./ThinkMDRender.vue";
 
 import type { AIData } from "@/utils/Chat";
+import SiteSeekLandSelectRender from "./SiteSeekLandSelectRender.vue";
 
 defineProps<{
   content: AIData
@@ -44,6 +45,7 @@ defineProps<{
     <PointMapRender v-else-if="content.type === 'point-map'" :content="content.data" />
     <HeatmapRender v-else-if="content.type === 'heatmap-map'" :content="content.data" />
     <ThinkMDRender v-else-if="content.type === 'think-string'" :content="content.data" />
+    <SiteSeekLandSelectRender v-else-if="content.type === 'siteseek-land-select'" :content="content.data" />
     <div v-else>未知的数据类型，渲染组件待扩展...</div>
   </div>
 </template>

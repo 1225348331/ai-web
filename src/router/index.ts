@@ -196,6 +196,26 @@ export const applicationRoute: RouteRecordRaw[] = [
 			iconUrl: 'https://ai-bot.cn/wp-content/uploads/2024/07/bige-website01-副本.png',
 		},
 	},
+	{
+		path: '/rent-analysis',
+		name: 'rent-analysis',
+		component: () => import('@/components/AI/Application/20-rent-analysis/index.vue'),
+		meta: {
+			name: '租金评估',
+			description: '租金评估、直出报告！',
+			iconUrl: 'https://ai-bot.cn/wp-content/uploads/2023/03/quillbot-icon.png',
+		},
+	},
+	{
+		path: '/kunshan-site-seek',
+		name: 'kunshan-site-seek',
+		component: () => import('@/components/AI/Application/21-kunshan-site-seek/index.vue'),
+		meta: {
+			name: '昆山选址',
+			description: '工业选址、精准高效！',
+			iconUrl: 'https://ai-bot.cn/wp-content/uploads/2023/03/huoshan-writing-icon.png',
+		},
+	},
 ];
 
 const router = createRouter({
